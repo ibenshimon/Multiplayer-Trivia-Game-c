@@ -20,10 +20,10 @@ A multiplayer terminal-based trivia game written in C using TCP sockets, multipl
 - Build System: Makefile
 - Platform: Linux / Unix
 
-### Architecture
+## Architecture
 The project consists of two separate programs:
 
-## Server
+### Server
 The server:
 - accepts incoming player connections
 - loads trivia questions from a file
@@ -33,7 +33,7 @@ The server:
 - tracks scores
 - announces winners
 
-## Client
+### Client
 The client:
 - connects to the server
 - sends player input
